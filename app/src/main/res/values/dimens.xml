@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         Spacing scale (4dp grid)
+         ============================================================ -->
+    <dimen name="space_xxs">2dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">20dp</dimen>
+    <dimen name="space_2xl">24dp</dimen>
+    <dimen name="space_3xl">32dp</dimen>
+    <dimen name="space_4xl">40dp</dimen>
+
+    <!-- Horizontal screen gutter -->
+    <dimen name="screen_gutter">20dp</dimen>
+
+    <!-- Vertical rhythm between major blocks -->
+    <dimen name="section_gap">24dp</dimen>
+
+    <!-- ============================================================
+         Corner radii
+         ============================================================ -->
+    <dimen name="radius_xs">8dp</dimen>
+    <dimen name="radius_sm">12dp</dimen>
+    <dimen name="radius_md">16dp</dimen>
+    <dimen name="radius_lg">20dp</dimen>
+    <dimen name="radius_xl">26dp</dimen>
+    <dimen name="radius_pill">100dp</dimen>
+
+    <!-- ============================================================
+         Components
+         ============================================================ -->
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_stroke">1dp</dimen>
+
+    <dimen name="hero_padding">22dp</dimen>
+    <dimen name="item_thumb_size">76dp</dimen>
+    <dimen name="item_thumb_radius">16dp</dimen>
+    <dimen name="item_glyph_size">46dp</dimen>
+    <dimen name="detail_hero_height">240dp</dimen>
+
+    <dimen name="nav_icon_size">22dp</dimen>
+    <dimen name="field_height">52dp</dimen>
+    <dimen name="chip_height">36dp</dimen>
+    <dimen name="avatar_size">44dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_display">30sp</dimen>
+    <dimen name="text_title">25sp</dimen>
+    <dimen name="text_headline">19sp</dimen>
+    <dimen name="text_subtitle">16sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+    <dimen name="text_micro">11sp</dimen>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    Wallet illustration. Drawn on a 96x96 viewport so it scales cleanly inside
+    the 72dp item thumbnail tile.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Body -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M30,32 H66 A10,10 0 0 1 76,42 V62 A10,10 0 0 1 66,72 H30 A10,10 0 0 1 20,62 V42 A10,10 0 0 1 30,32 Z" />
+
+    <!-- Inner card peeking out of the top -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M40,22 H58 A5,5 0 0 1 63,27 V34 H35 V27 A5,5 0 0 1 40,22 Z" />
+
+    <!-- Strap / flap -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M60,42 H68 A8,8 0 0 1 76,50 V54 A8,8 0 0 1 68,62 H60 A8,8 0 0 1 52,54 V50 A8,8 0 0 1 60,42 Z" />
+
+    <!-- Clasp -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M60,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+
+    <!-- Stitching -->
+    <path
+        android:fillColor="#256B52"
+        android:pathData="M26,66 H42 V68 H26 Z" />
+</vector>

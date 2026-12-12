@@ -1,0 +1,1 @@
+{"name":"reclaim-tests","private":true,"dependencies":{"firebase-tools":"^15.37.0"},"devDependencies":{"@firebase/rules-unit-testing":"^6.0.0","jest":"^30.5.2"},"scripts":{"test":"jest"}}

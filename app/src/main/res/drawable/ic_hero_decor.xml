@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Nested translucent rings give the banner depth without a gradient. -->
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M120,100 m-86,0 a86,86 0 1,0 172,0 a86,86 0 1,0 -172,0 Z" />
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M120,100 m-62,0 a62,62 0 1,0 124,0 a62,62 0 1,0 -124,0 Z" />
+    <path
+        android:fillColor="#1FFFFFFF"
+        android:pathData="M120,100 m-38,0 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 Z" />
+</vector>

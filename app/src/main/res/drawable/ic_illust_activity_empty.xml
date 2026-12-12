@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <path
+        android:fillColor="#E4EDE6"
+        android:pathData="M60,14 C86,14 106,34 106,60 C106,86 86,106 60,106 C34,106 14,86 14,60 C14,34 34,14 60,14 Z" />
+
+    <!-- Vertical timeline stem -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,34 V86"
+        android:strokeColor="#CBD9CF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Timeline cards -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,32 H88 A5,5 0 0 1 93,37 V47 A5,5 0 0 1 88,52 H50 A5,5 0 0 1 45,47 V37 A5,5 0 0 1 50,32 Z"
+        android:strokeColor="#174B3A"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,60 H84 A5,5 0 0 1 89,65 V75 A5,5 0 0 1 84,80 H50 A5,5 0 0 1 45,75 V65 A5,5 0 0 1 50,60 Z"
+        android:strokeColor="#CBD9CF"
+        android:strokeWidth="2" />
+
+    <!-- Nodes -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M38,42 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M38,70 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Notebook illustration (96x96 viewport). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Cover -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M34,20 H64 A6,6 0 0 1 70,26 V72 A6,6 0 0 1 64,78 H34 A6,6 0 0 1 28,72 V26 A6,6 0 0 1 34,20 Z" />
+
+    <!-- Spine -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M34,20 H40 A6,6 0 0 1 46,26 V72 A6,6 0 0 1 40,78 H34 A6,6 0 0 1 28,72 V26 A6,6 0 0 1 34,20 Z" />
+
+    <!-- Ruled lines -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M52,34 H64 V38 H52 Z" />
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M52,44 H66 V48 H52 Z" />
+    <path
+        android:fillColor="#AFBEB4"
+        android:pathData="M52,54 H60 V58 H52 Z" />
+
+    <!-- Bookmark ribbon -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M58,20 H64 V34 L61,30.5 L58,34 Z" />
+</vector>

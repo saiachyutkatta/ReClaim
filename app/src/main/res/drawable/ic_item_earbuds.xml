@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Wireless earbuds case illustration (96x96 viewport). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Left bud -->
+    <path
+        android:fillColor="#256B52"
+        android:pathData="M36,26 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z" />
+    <path
+        android:fillColor="#256B52"
+        android:pathData="M35,26 H41 A3,3 0 0 1 44,29 V42 A3,3 0 0 1 41,45 H35 A3,3 0 0 1 32,42 V29 A3,3 0 0 1 35,26 Z" />
+
+    <!-- Right bud -->
+    <path
+        android:fillColor="#256B52"
+        android:pathData="M60,26 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z" />
+    <path
+        android:fillColor="#256B52"
+        android:pathData="M59,26 H65 A3,3 0 0 1 68,29 V42 A3,3 0 0 1 65,45 H59 A3,3 0 0 1 56,42 V29 A3,3 0 0 1 59,26 Z" />
+
+    <!-- Case -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M38,40 H58 A16,16 0 0 1 74,56 V60 A16,16 0 0 1 58,76 H38 A16,16 0 0 1 22,60 V56 A16,16 0 0 1 38,40 Z" />
+
+    <!-- Lid seam -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M22,56 H74 V58 H22 Z" />
+
+    <!-- Status light -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M48,68 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+</vector>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <path
+        android:fillColor="#E4EDE6"
+        android:pathData="M60,14 C86,14 106,34 106,60 C106,86 86,106 60,106 C34,106 14,86 14,60 C14,34 34,14 60,14 Z" />
+
+    <!-- Clipboard body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,30 H82 A7,7 0 0 1 89,37 V87 A7,7 0 0 1 82,94 H38 A7,7 0 0 1 31,87 V37 A7,7 0 0 1 38,30 Z"
+        android:strokeColor="#174B3A"
+        android:strokeWidth="2.5" />
+
+    <!-- Clipboard clip -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M48,24 H72 A4,4 0 0 1 76,28 V34 A4,4 0 0 1 72,38 H48 A4,4 0 0 1 44,34 V28 A4,4 0 0 1 48,24 Z" />
+
+    <!-- Checklist lines -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M46,50 H76 V54 H46 Z M46,64 H72 V68 H46 Z M46,78 H64 V82 H46 Z" />
+
+    <!-- Terracotta pin badge -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M82,76 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,70 V82 M76,76 H88"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+</vector>

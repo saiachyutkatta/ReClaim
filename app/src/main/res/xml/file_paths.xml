@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="report_photos" path="Pictures/ReClaim" />
+    <cache-path name="captured_photos" path="." />
+    <files-path name="pending_photos" path="pending_photos" />
+</paths>

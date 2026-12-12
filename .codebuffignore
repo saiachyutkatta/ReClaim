@@ -1,0 +1,12 @@
+# Generated Android/Gradle output and intermediate resources.
+# These are reproducible build artifacts and must not be snapshotted.
+.gradle/
+build/
+app/build/
+app/build/intermediates/
+app/build/generated/
+app/build/outputs/
+**/build/
+*.apk
+*.aab
+*.ap_

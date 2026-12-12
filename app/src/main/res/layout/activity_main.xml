@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Destination screens are swapped into this container. -->
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/fragment_container"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Shared bottom navigation: elevated white dock with hairline divider and Material 3 active pill. -->
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottom_nav"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_nav_top_border"
+            app:elevation="8dp"
+            app:itemActiveIndicatorStyle="@style/Widget.ReClaim.BottomNav.Indicator"
+            app:itemIconSize="@dimen/nav_icon_size"
+            app:itemIconTint="@color/nav_item_color"
+            app:itemPaddingBottom="8dp"
+            app:itemPaddingTop="10dp"
+            app:itemRippleColor="@color/forest_container"
+            app:itemTextAppearanceActive="@style/TextAppearance.ReClaim.NavLabelActive"
+            app:itemTextAppearanceInactive="@style/TextAppearance.ReClaim.NavLabel"
+            app:itemTextColor="@color/nav_item_color"
+            app:labelVisibilityMode="labeled"
+            app:menu="@menu/menu_bottom_nav" />
+    </LinearLayout>
+
+    <!-- Floating Buggy assistant -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/buggy_fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="@dimen/space_lg"
+        android:layout_marginBottom="96dp"
+        android:contentDescription="Buggy assistant"
+        app:backgroundTint="@color/forest_primary"
+        app:borderWidth="1.5dp"
+        app:elevation="6dp"
+        app:rippleColor="@color/hero_overlay_line"
+        app:shapeAppearanceOverlay="@style/Shape.ReClaim.Large"
+        app:srcCompat="@drawable/ic_buggy"
+        app:tint="@color/white" />
+</FrameLayout>

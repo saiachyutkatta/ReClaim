@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         Brand
+         ============================================================ -->
+    <string name="app_name">ReClaim</string>
+    <string name="brand_word_re">Re</string>
+    <string name="brand_word_claim">Claim</string>
+    <string name="tagline">Lost Something? Find It Again.</string>
+    <string name="brand_mark_desc">ReClaim brand mark</string>
+
+    <!-- ============================================================
+         Navigation
+         ============================================================ -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_my_reports">My Reports</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_back">Go back</string>
+
+    <!-- ============================================================
+         Home
+         ============================================================ -->
+    <string name="home_tagline_heading">Every lost item has a way back.</string>
+    <string name="home_hero_headline">Let\'s bring it home.</string>
+    <string name="home_hero_sub">Report an item in under a minute. ReClaim keeps it visible to everyone who can help.</string>
+    <string name="action_report_lost">Report Lost</string>
+    <string name="action_report_found">Report Found</string>
+    <string name="home_search_hint">Search items or locations</string>
+    <string name="home_community_title">Community reports</string>
+    <string name="home_categories_title">Categories</string>
+    <string name="home_matches_title">Possible matches</string>
+    <string name="action_see_all">See all</string>
+    <string name="filter_all">All</string>
+    <string name="filter_lost">Lost</string>
+    <string name="filter_found">Found</string>
+    <string name="home_demo_notice">Sample data shown for preview purposes.</string>
+
+    <!-- ============================================================
+         Explore
+         ============================================================ -->
+    <string name="explore_title">Explore</string>
+    <string name="explore_subtitle">Browse every lost and found report shared by the community.</string>
+    <string name="explore_search_hint">Search items or locations</string>
+    <string name="explore_categories_label">Categories</string>
+
+    <!-- Categories -->
+    <string name="category_all">All categories</string>
+    <string name="category_accessories">Accessories</string>
+    <string name="category_essentials">Essentials</string>
+    <string name="category_electronics">Electronics</string>
+    <string name="category_documents">Documents</string>
+
+    <!-- Empty states -->
+    <string name="explore_empty_title">Nothing matches yet</string>
+    <string name="explore_empty_body">Try a different word, or clear your filters to see every report.</string>
+    <string name="action_clear_filters">Clear filters</string>
+    <string name="home_empty_title">No reports in this filter</string>
+    <string name="home_empty_body">Switch back to All to see every community report.</string>
+
+    <!-- ============================================================
+         My Reports
+         ============================================================ -->
+    <string name="my_reports_title">My Reports</string>
+    <string name="my_reports_subtitle">A home for the items you personally report.</string>
+    <string name="my_reports_banner_title">Your reports</string>
+    <string name="my_reports_banner_body">Reports you create will appear here with their current status.</string>
+    <string name="my_reports_sample_label">Reports</string>
+    <string name="my_reports_sample_notice">Reports you create will appear here.</string>
+    <string name="my_reports_create_cta">Create a report</string>
+    <string name="my_reports_placeholder_title">No personal reports yet</string>
+    <string name="my_reports_placeholder_body">Once report creation ships, the items you post will appear here with their recovery status.</string>
+
+    <!-- ============================================================
+         Profile
+         ============================================================ -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_guest_name">Guest user</string>
+    <string name="profile_guest_subtitle">No account connected</string>
+    <string name="profile_banner_title">Your account</string>
+    <string name="profile_banner_body">Sign in to sync your reports and manage your account.</string>
+    <string name="profile_rows_label">Settings and information</string>
+    <string name="profile_row_account">Account settings</string>
+    <string name="profile_row_account_sub">Sign-in, personal details</string>
+    <string name="profile_row_privacy">Privacy</string>
+    <string name="profile_row_privacy_sub">How your reports are handled</string>
+    <string name="profile_row_help">Help &amp; support</string>
+    <string name="profile_row_help_sub">Guides and answers</string>
+    <string name="profile_row_about">About ReClaim</string>
+    <string name="profile_row_about_sub">Version, credits and purpose</string>
+    <string name="profile_version">ReClaim · v2.0</string>
+
+    <!-- ============================================================
+         Phase 2 dialogs
+         ============================================================ -->
+    <string name="phase2_title">Coming in Phase 2</string>
+    <string name="phase2_report_lost_body">Report creation is not part of Phase 1, so nothing has been submitted. In Phase 2 you will be able to photograph the item, add the place and time you lost it, and publish it to the community.</string>
+    <string name="phase2_report_found_body">Report creation is not part of Phase 1, so nothing has been submitted. In Phase 2 you will be able to post a found item with photos, the location where you found it and a way for the owner to reach you.</string>
+    <string name="phase2_detail_body">Report management — editing, deleting and updating recovery status — arrives in Phase 2.</string>
+    <string name="phase2_account_body">Sign-in and account settings are not available in the Phase 1 prototype.</string>
+    <string name="phase2_privacy_body">A full privacy policy will ship with the Phase 2 release.</string>
+    <string name="phase2_help_body">Guides, FAQs and contact options are planned for Phase 2.</string>
+    <string name="dialog_got_it">Got it</string>
+
+    <!-- About dialog -->
+    <string name="about_title">About ReClaim</string>
+    <string name="about_body">ReClaim helps people report lost and found belongings and reconnect them through intelligent potential matching.\n\nTagline: Every lost item has a way back.</string>
+
+    <!-- ============================================================
+         Item detail
+         ============================================================ -->
+    <string name="detail_title">Report preview</string>
+    <string name="detail_preview_badge">Preview · demo data</string>
+    <string name="detail_preview_notice">This is a sample report included with the app for design preview. It is not a real community post.</string>
+    <string name="detail_section_details">Report details</string>
+    <string name="detail_label_status">Status</string>
+    <string name="detail_label_location">Location</string>
+    <string name="detail_label_date">Reported on</string>
+    <string name="detail_label_category">Category</string>
+    <string name="detail_section_description">Description</string>
+    <string name="detail_cta_title">Potential matches</string>
+    <string name="detail_cta_body">Matching suggestions appear when relevant reports are found.</string>
+    <string name="detail_private_chat_title">Private chat</string>
+    <string name="detail_private_chat_body">Your conversation is private. Only you and the other authorised participant can access this chat. Keep personal and sensitive information safe.</string>
+
+    <!-- ============================================================
+         Shared content descriptions
+         ============================================================ -->
+    <string name="cd_item_thumbnail">Item thumbnail</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_query">Clear search</string>
+    <string name="cd_brand_avatar">Profile placeholder</string>
+    <string name="cd_chevron">Opens a new section</string>
+    <string name="cd_item_icon">Item icon</string>
+</resources>

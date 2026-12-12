@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Polished UI strings added for the ReClaim transformation -->
+    <string name="home_live_campus_feed">Live Lost &amp; Found feed</string>
+    <string name="home_matches_sub">Smart suggestions based on category, keywords &amp; location</string>
+    <string name="home_quick_categories">Browse by category</string>
+
+    <string name="my_reports_stats_total">Total</string>
+    <string name="my_reports_stats_lost">Lost</string>
+    <string name="my_reports_stats_found">Found</string>
+    <string name="my_reports_empty_title">No personal reports yet</string>
+    <string name="my_reports_empty_body">Items you report as lost or found will appear here so you can update or manage them anytime.</string>
+    <string name="my_reports_signed_out_body">Sign in to view and manage your personal lost and found reports.</string>
+    <string name="my_reports_tip">Tap any report below to edit details, review info, or mark it resolved by deleting it.</string>
+
+    <string name="detail_header_title">Report details</string>
+    <string name="detail_reported_by">Reported by %1$s</string>
+    <string name="detail_community_member">Community member</string>
+    <string name="detail_privacy_badge">Privacy protected · Email hidden</string>
+    <string name="detail_request_sent_btn">Chat request sent</string>
+
+    <string name="form_section_details">Item details</string>
+    <string name="form_section_where_when">Where &amp; when</string>
+    <string name="form_section_photo">Photo evidence</string>
+    <string name="form_photo_tap_hint">Tap to take a photo or upload from gallery</string>
+    <string name="form_type_lost_sub">Missing item</string>
+    <string name="form_type_found_sub">Found nearby</string>
+
+    <string name="welcome_title">Welcome to ReClaim</string>
+    <string name="welcome_body">Sign in to publish lost or found reports, discover potential matches, and message community members privately.</string>
+    <string name="welcome_privacy_note">Your email stays private — only your display alias is shown.</string>
+    <string name="welcome_sign_in">Sign In</string>
+    <string name="welcome_create_account">Create Account</string>
+    <string name="welcome_guest">Continue as Guest</string>
+
+    <string name="buggy_status">Community guide · Ready to help</string>
+    <string name="buggy_thinking">Buggy is thinking…</string>
+
+    <string name="chat_inbox_sub">Private conversations &amp; match requests</string>
+    <string name="chat_privacy_compact">Private chat · Never share passwords or sensitive IDs</string>
+    <string name="chat_missing_unavailable">This conversation is unavailable right now. Please try opening it again from Messages.</string>
+
+    <string name="profile_account_sign_in">Sign in or register</string>
+    <string name="profile_account_sign_in_sub">Sync reports and unlock private messaging</string>
+    <string name="profile_account_sign_out">Sign out</string>
+    <string name="profile_account_sign_out_sub">Signed in · Tap to sign out</string>
+
+    <string name="about_headline">Reconnecting lost belongings, safely.</string>
+    <string name="about_mission">ReClaim is a privacy-first Lost &amp; Found platform built to help people reunite with lost items quickly—without exposing personal emails or phone numbers.</string>
+    <string name="about_step_1_title">Report in under a minute</string>
+    <string name="about_step_1_body">Post a lost or found item with category, location, date, and optional photo.</string>
+    <string name="about_step_2_title">Intelligent matching</string>
+    <string name="about_step_2_body">Automatic keyword, location, category, and date scoring highlights likely pairs.</string>
+    <string name="about_step_3_title">Private chat</string>
+    <string name="about_step_3_body">Connect through alias-only chat requests with built-in blocking and reporting.</string>
+
+    <string name="help_title">Help &amp; Support</string>
+    <string name="help_subtitle">Answers, quick tips, and troubleshooting for ReClaim.</string>
+    <string name="help_search_hint">Search help topics…</string>
+
+    <string name="privacy_title">Privacy Centre</string>
+    <string name="privacy_subtitle">How ReClaim protects your identity, photos, and chats.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    ReClaim brand mark: a forest-green disc holding a "return home" arrow,
+    with a terracotta accent dot.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Disc -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M24,3 a21,21 0 1,0 0,42 a21,21 0 1,0 0,-42 Z" />
+
+    <!-- Arrow head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,13.5 L33,24 H15 Z" />
+
+    <!-- Arrow shaft -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,21 a2.6,2.6 0 0 1 2.6,2.6 V35 a2.6,2.6 0 0 1 -5.2,0 V23.6 A2.6,2.6 0 0 1 24,21 Z" />
+
+    <!-- Terracotta accent -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M36.5,14.5 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+</vector>

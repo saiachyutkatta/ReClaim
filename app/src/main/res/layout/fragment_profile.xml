@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/screen_gutter"
+        android:paddingTop="@dimen/space_xl"
+        android:paddingEnd="@dimen/screen_gutter"
+        android:paddingBottom="@dimen/space_3xl">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/profile_title"
+            android:textAppearance="@style/TextAppearance.ReClaim.Title" />
+
+        <!-- ============================================================
+             Profile Hero Card
+             ============================================================ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/profile_hero_card"
+            style="@style/Widget.ReClaim.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_lg"
+            app:cardElevation="3dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:padding="@dimen/space_xl">
+
+                <!-- Avatar + Camera Edit Badge -->
+                <FrameLayout
+                    android:layout_width="88dp"
+                    android:layout_height="88dp">
+
+                    <FrameLayout
+                        android:layout_width="84dp"
+                        android:layout_height="84dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="@color/forest_container"
+                        android:clipToOutline="true"
+                        android:padding="2dp">
+
+                        <ImageView
+                            android:id="@+id/profile_photo_view"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_circle"
+                            android:clipToOutline="true"
+                            android:contentDescription="@string/cd_brand_avatar"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ic_nav_profile" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:id="@+id/profile_photo_button"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_gravity="bottom|end"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="@color/forest_primary"
+                        android:clickable="true"
+                        android:contentDescription="@string/profile_edit_alias"
+                        android:elevation="3dp"
+                        android:focusable="true">
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_camera"
+                            app:tint="@color/white" />
+                    </FrameLayout>
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/profile_alias_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_md"
+                    android:gravity="center"
+                    android:text="@string/profile_guest_name"
+                    android:textAppearance="@style/TextAppearance.ReClaim.Headline"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/profile_subtitle_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:gravity="center"
+                    android:text="@string/profile_guest_subtitle"
+                    android:textAppearance="@style/TextAppearance.ReClaim.Caption" />
+
+                <TextView
+                    android:id="@+id/profile_bio_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_sm"
+                    android:gravity="center"
+                    android:lineSpacingMultiplier="1.25"
+                    android:text=""
+                    android:textAppearance="@style/TextAppearance.ReClaim.BodyMuted"
+                    android:textSize="@dimen/text_caption"
+                    android:visibility="gone"
+                    tools:text="Computer Science · Campus Library regular"
+                    tools:visibility="visible" />
+
+                <LinearLayout
+                    android:id="@+id/profile_status_pill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_md"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/forest_mist"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="12dp"
+                    android:paddingTop="5dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="5dp"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <ImageView
+                        android:id="@+id/profile_status_icon"
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_verified"
+                        app:tint="@color/forest_primary" />
+
+                    <TextView
+                        android:id="@+id/profile_status_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="5dp"
+                        android:text="@string/profile_verified"
+                        android:textColor="@color/forest_dark"
+                        android:textSize="11.5sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/profile_edit_button"
+                    style="@style/Widget.ReClaim.Button.Secondary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="42dp"
+                    android:layout_marginTop="@dimen/space_lg"
+                    android:minHeight="42dp"
+                    android:paddingStart="@dimen/space_xl"
+                    android:paddingEnd="@dimen/space_xl"
+                    android:text="Edit profile"
+                    app:cornerRadius="@dimen/radius_pill"
+                    app:icon="@drawable/ic_edit"
+                    app:iconSize="16dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ============================================================
+             Settings & Navigation rows
+             ============================================================ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/section_gap"
+            android:text="@string/profile_rows_label"
+            android:textAppearance="@style/TextAppearance.ReClaim.SectionLabel" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/profile_menu_card"
+            style="@style/Widget.ReClaim.Card.Flat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_sm">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Messages Inbox -->
+                <LinearLayout
+                    android:id="@+id/profile_row_messages"
+                    style="@style/Widget.ReClaim.ProfileRow">
+
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="@color/forest_mist">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_chat"
+                            app:tint="@color/forest_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_md"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_messages"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Subtitle"
+                            android:textSize="@dimen/text_body" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_messages_sub"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Micro" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:contentDescription="@string/cd_chevron"
+                        android:src="@drawable/ic_chevron_right"
+                        app:tint="@color/text_muted" />
+                </LinearLayout>
+
+                <View style="@style/Widget.ReClaim.Divider" />
+
+                <!-- Account (Sign in / Sign out) -->
+                <LinearLayout
+                    android:id="@+id/profile_row_account"
+                    style="@style/Widget.ReClaim.ProfileRow">
+
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="@color/forest_mist">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_account"
+                            app:tint="@color/forest_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_md"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/profile_account_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_account"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Subtitle"
+                            android:textSize="@dimen/text_body" />
+
+                        <TextView
+                            android:id="@+id/profile_account_sub"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_account_sub"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Micro" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:contentDescription="@string/cd_chevron"
+                        android:src="@drawable/ic_chevron_right"
+                        app:tint="@color/text_muted" />
+                </LinearLayout>
+
+                <View style="@style/Widget.ReClaim.Divider" />
+
+                <!-- Privacy -->
+                <LinearLayout
+                    android:id="@+id/profile_row_privacy"
+                    style="@style/Widget.ReClaim.ProfileRow">
+
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="@color/forest_mist">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_shield"
+                            app:tint="@color/forest_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_md"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_privacy"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Subtitle"
+                            android:textSize="@dimen/text_body" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_privacy_sub"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Micro" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:contentDescription="@string/cd_chevron"
+                        android:src="@drawable/ic_chevron_right"
+                        app:tint="@color/text_muted" />
+                </LinearLayout>
+
+                <View style="@style/Widget.ReClaim.Divider" />
+
+                <!-- Help & Support -->
+                <LinearLayout
+                    android:id="@+id/profile_row_help"
+                    style="@style/Widget.ReClaim.ProfileRow">
+
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="@color/forest_mist">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_help"
+                            app:tint="@color/forest_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_md"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_help"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Subtitle"
+                            android:textSize="@dimen/text_body" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_help_sub"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Micro" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:contentDescription="@string/cd_chevron"
+                        android:src="@drawable/ic_chevron_right"
+                        app:tint="@color/text_muted" />
+                </LinearLayout>
+
+                <View style="@style/Widget.ReClaim.Divider" />
+
+                <!-- About ReClaim -->
+                <LinearLayout
+                    android:id="@+id/profile_row_about"
+                    style="@style/Widget.ReClaim.ProfileRow">
+
+                    <FrameLayout
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_circle"
+                        android:backgroundTint="@color/forest_mist">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_info"
+                            app:tint="@color/forest_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_md"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_about"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Subtitle"
+                            android:textSize="@dimen/text_body" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_row_about_sub"
+                            android:textAppearance="@style/TextAppearance.ReClaim.Micro" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:contentDescription="@string/cd_chevron"
+                        android:src="@drawable/ic_chevron_right"
+                        app:tint="@color/text_muted" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Branding footer -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/section_gap"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/brand_mark_desc"
+                android:scaleType="fitCenter"
+                android:src="@drawable/reclaim_logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_sm"
+                android:text="@string/tagline"
+                android:textAppearance="@style/TextAppearance.ReClaim.Caption" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:text="@string/profile_version"
+                android:textAppearance="@style/TextAppearance.ReClaim.Micro"
+                tools:ignore="SmallSp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

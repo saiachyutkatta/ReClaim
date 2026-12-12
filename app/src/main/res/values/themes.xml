@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ReClaim" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Primary: forest green -->
+        <item name="colorPrimary">@color/forest_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/forest_container</item>
+        <item name="colorOnPrimaryContainer">@color/forest_container_on</item>
+
+        <!-- Secondary: terracotta -->
+        <item name="colorSecondary">@color/terracotta</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/terracotta_container</item>
+        <item name="colorOnSecondaryContainer">@color/terracotta_container_on</item>
+
+        <!-- Surfaces -->
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/charcoal</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="colorSurfaceContainer">@color/white</item>
+        <item name="colorSurfaceContainerLow">@color/cream_elevated</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_variant</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/cream_background</item>
+        <item name="colorOnBackground">@color/text_dark</item>
+
+        <!-- Outlines -->
+        <item name="colorOutline">@color/border_soft</item>
+        <item name="colorOutlineVariant">@color/border_soft</item>
+
+        <!-- Error kept close to terracotta so the palette stays cohesive -->
+        <item name="colorError">@color/terracotta_dark</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- System bars -->
+        <item name="android:windowBackground">@color/cream_background</item>
+        <item name="android:statusBarColor">@color/cream_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+
+        <!-- Activity transitions -->
+        <item name="android:windowAnimationStyle">@style/Animation.ReClaim.Activity</item>
+
+        <!-- Rounded, soft shape language -->
+        <item name="shapeAppearanceCornerExtraSmall">@style/Shape.ReClaim.ExtraSmall</item>
+        <item name="shapeAppearanceCornerSmall">@style/Shape.ReClaim.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/Shape.ReClaim.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.ReClaim.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/Shape.ReClaim.ExtraLarge</item>
+
+        <!-- Dialogs -->
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.ReClaim.Dialog</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.ReClaim.Dialog</item>
+
+        <!-- Chips -->
+        <item name="chipStyle">@style/Widget.ReClaim.Chip</item>
+    </style>
+
+    <style name="Animation.ReClaim.Activity" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_in_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/slide_out_left</item>
+        <item name="android:activityCloseEnterAnimation">@anim/slide_in_left</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_out_right</item>
+    </style>
+
+    <!-- ============================================================
+         Shape appearances
+         ============================================================ -->
+    <style name="Shape.ReClaim.ExtraSmall" parent="ShapeAppearance.Material3.Corner.ExtraSmall">
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="Shape.ReClaim.Small" parent="ShapeAppearance.Material3.Corner.Small">
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Shape.ReClaim.Medium" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="Shape.ReClaim.Large" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="Shape.ReClaim.ExtraLarge" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerSize">26dp</item>
+    </style>
+
+    <!-- ============================================================
+         Dialog overlay
+         ============================================================ -->
+    <style name="ThemeOverlay.ReClaim.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/forest_primary</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.ReClaim.Large</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.ReClaim.Button.Text</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.ReClaim.Button.Text</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.ReClaim.Button.Text</item>
+    </style>
+</resources>

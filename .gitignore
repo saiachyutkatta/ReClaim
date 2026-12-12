@@ -1,0 +1,44 @@
+*.iml
+.gradle/
+.gradle
+/local.properties
+/.idea/
+.idea/
+.DS_Store
+/build
+/app/build
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+node_modules/
+.firebase/
+*.log
+firebase-debug.log
+database-debug.log
+
+# Local debug artifacts (UI hierarchy dumps / test previews)
+/d.xml
+/camera_test_preview.png
+gradle/*.backup.properties
+
+# Never commit local service credentials or signing material.
+# Copy reclaim-secrets.example.properties to reclaim-secrets.properties and fill it in.
+/reclaim-secrets.properties
+*.keystore
+*.jks
+*.p12
+*service-account*.json
+firebase-adminsdk*.json
+.env
+.env.*
+!.env.example
+
+# Firebase client config. Download your own from the Firebase Console and
+# place it at app/google-services.json (see README). The app builds without
+# it; the google-services plugin is only applied when the file exists.
+app/google-services.json
+google-services.json

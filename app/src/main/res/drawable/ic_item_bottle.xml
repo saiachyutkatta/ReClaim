@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Blue water bottle illustration (96x96 viewport). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Bottle body -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M36,44 A12,12 0 0 1 60,44 V66 A12,12 0 0 1 36,66 Z" />
+
+    <!-- Label band -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M36,50 H60 V62 H36 Z" />
+
+    <!-- Glass highlight -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M42,48 H45 V64 H42 Z" />
+
+    <!-- Cap -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M47,20 H49 A5,5 0 0 1 54,25 V31 A5,5 0 0 1 49,36 H47 A5,5 0 0 1 42,31 V25 A5,5 0 0 1 47,20 Z" />
+</vector>

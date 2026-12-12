@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.ReClaim.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_md"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_lg">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/req_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.ReClaim.Subtitle"
+                android:textSize="15.5sp"
+                tools:text="Request — Quiet Fox" />
+
+            <TextView
+                android:id="@+id/req_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill"
+                android:paddingStart="10dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="10dp"
+                android:paddingBottom="3dp"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                tools:backgroundTint="@color/amber_soft"
+                tools:text="Waiting"
+                tools:textColor="@color/amber_text" />
+
+            <TextView
+                android:id="@+id/req_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_sm"
+                android:textAppearance="@style/TextAppearance.ReClaim.Micro"
+                tools:text="12 Nov" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/req_report"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/forest_primary"
+            android:textSize="12.5sp"
+            android:textStyle="bold"
+            tools:text="About: Black leather wallet" />
+
+        <TextView
+            android:id="@+id/req_intro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_sm"
+            android:background="@drawable/bg_banner_sage"
+            android:padding="@dimen/space_sm"
+            android:textAppearance="@style/TextAppearance.ReClaim.BodyMuted"
+            android:textSize="@dimen/text_caption" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_md"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/req_accept"
+                style="@style/Widget.ReClaim.Button.Pill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/forest_primary"
+                android:text="@string/chat_accept"
+                android:textColor="@color/white"
+                android:visibility="gone"
+                app:icon="@drawable/ic_check"
+                app:iconTint="@color/white" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/req_decline"
+                style="@style/Widget.ReClaim.Button.Pill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/white"
+                android:text="@string/chat_decline"
+                android:textColor="@color/terracotta_dark"
+                android:visibility="gone"
+                app:icon="@drawable/ic_close"
+                app:iconTint="@color/terracotta_dark"
+                app:strokeColor="@color/terracotta_border"
+                app:strokeWidth="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/req_cancel"
+                style="@style/Widget.ReClaim.Button.Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/action_cancel_request"
+                android:textColor="@color/terracotta_dark"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/req_open"
+                style="@style/Widget.ReClaim.Button.Pill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/forest_primary"
+                android:text="@string/chat_open"
+                android:textColor="@color/white"
+                android:visibility="gone"
+                app:icon="@drawable/ic_arrow_forward"
+                app:iconTint="@color/white" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

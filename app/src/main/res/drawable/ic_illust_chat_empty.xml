@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <path
+        android:fillColor="#E4EDE6"
+        android:pathData="M60,14 C86,14 106,34 106,60 C106,86 86,106 60,106 C34,106 14,86 14,60 C14,34 34,14 60,14 Z" />
+
+    <!-- Back bubble -->
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M48,32 H84 A10,10 0 0 1 94,42 V62 A10,10 0 0 1 84,72 H76 L80,82 L67,72 H48 A10,10 0 0 1 38,62 V42 A10,10 0 0 1 48,32 Z" />
+
+    <!-- Front bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,46 H68 A10,10 0 0 1 78,56 V74 A10,10 0 0 1 68,84 H46 L35,92 L38,84 H32 A10,10 0 0 1 22,74 V56 A10,10 0 0 1 32,46 Z"
+        android:strokeColor="#174B3A"
+        android:strokeWidth="2.5" />
+
+    <!-- Shield dot / lock indicator -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M38,65 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 M50,65 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 M62,65 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <!-- Terracotta privacy shield badge -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M85,36 L96,40 V49 C96,55.5 91.2,61 85,63 C78.8,61 74,55.5 74,49 V40 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,49 L84.5,51.5 L89.5,46.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2" />
+</vector>

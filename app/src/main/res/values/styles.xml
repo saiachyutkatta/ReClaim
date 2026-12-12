@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================
+         Typography
+         ============================================================ -->
+
+    <style name="TextAppearance.ReClaim.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/charcoal</item>
+        <item name="android:letterSpacing">-0.025</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/charcoal</item>
+        <item name="android:letterSpacing">-0.015</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.Headline" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/charcoal</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_subtitle</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/charcoal</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/charcoal</item>
+        <item name="android:lineSpacingMultiplier">1.22</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.BodyMuted" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:lineSpacingMultiplier">1.28</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.Micro" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_micro</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <!-- Small uppercase section label -->
+    <style name="TextAppearance.ReClaim.SectionLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">@dimen/text_micro</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <!-- Bottom navigation labels: crisp and legible on one line -->
+    <style name="TextAppearance.ReClaim.NavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="TextAppearance.ReClaim.NavLabelActive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/forest_primary</item>
+    </style>
+
+    <!-- Material 3 BottomNav Active Indicator Pill -->
+    <style name="Widget.ReClaim.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/forest_container</item>
+        <item name="android:width">56dp</item>
+        <item name="android:height">30dp</item>
+    </style>
+
+    <!-- ============================================================
+         Buttons
+         ============================================================ -->
+
+    <style name="Widget.ReClaim.Button" parent="Widget.Material3.Button">
+        <item name="android:textAppearance">@style/TextAppearance.ReClaim.Button</item>
+        <item name="android:minHeight">@dimen/field_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Forest green, filled -->
+    <style name="Widget.ReClaim.Button.Primary">
+        <item name="backgroundTint">@color/forest_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="iconTint">@color/white</item>
+        <item name="rippleColor">@color/hero_overlay_line</item>
+    </style>
+
+    <!-- White with forest border -->
+    <style name="Widget.ReClaim.Button.Secondary">
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/forest_primary</item>
+        <item name="iconTint">@color/forest_primary</item>
+        <item name="strokeColor">@color/forest_primary</item>
+        <item name="strokeWidth">1.25dp</item>
+        <item name="rippleColor">@color/forest_container</item>
+    </style>
+
+    <!-- Soft outlined neutral -->
+    <style name="Widget.ReClaim.Button.OutlinedSoft">
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="iconTint">@color/forest_primary</item>
+        <item name="strokeColor">@color/border_strong</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/sage_soft</item>
+    </style>
+
+    <!-- Danger outlined (Delete / Destructive) -->
+    <style name="Widget.ReClaim.Button.DangerOutlined">
+        <item name="backgroundTint">@color/terracotta_soft</item>
+        <item name="android:textColor">@color/terracotta_dark</item>
+        <item name="iconTint">@color/terracotta_dark</item>
+        <item name="strokeColor">@color/terracotta_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/terracotta_container</item>
+    </style>
+
+    <!-- Terracotta, filled -->
+    <style name="Widget.ReClaim.Button.Terracotta">
+        <item name="backgroundTint">@color/terracotta</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="iconTint">@color/white</item>
+        <item name="rippleColor">@color/hero_overlay_line</item>
+    </style>
+
+    <!-- White filled, sits on the forest hero banner -->
+    <style name="Widget.ReClaim.Button.OnHero">
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/forest_primary</item>
+        <item name="iconTint">@color/forest_primary</item>
+        <item name="rippleColor">@color/forest_container</item>
+    </style>
+
+    <!-- Translucent outline, sits on the forest hero banner -->
+    <style name="Widget.ReClaim.Button.OnHeroOutline">
+        <item name="backgroundTint">@color/hero_overlay_soft</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="iconTint">@color/white</item>
+        <item name="strokeColor">@color/hero_overlay_line</item>
+        <item name="strokeWidth">1.25dp</item>
+        <item name="rippleColor">@color/hero_overlay_line</item>
+    </style>
+
+    <!-- Compact pill button -->
+    <style name="Widget.ReClaim.Button.Pill" parent="Widget.ReClaim.Button">
+        <item name="android:minHeight">38dp</item>
+        <item name="cornerRadius">@dimen/radius_pill</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+    </style>
+
+    <!-- Compact text button used for "See all" style links -->
+    <style name="Widget.ReClaim.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAppearance">@style/TextAppearance.ReClaim.Button</item>
+        <item name="android:textColor">@color/forest_primary</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="cornerRadius">@dimen/radius_pill</item>
+        <item name="rippleColor">@color/forest_container</item>
+    </style>
+
+    <!-- ============================================================
+         Chips (filter)
+         ============================================================ -->
+
+    <style name="Widget.ReClaim.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAppearance">@style/TextAppearance.ReClaim.Button</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="chipBackgroundColor">@color/chip_bg_color</item>
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="chipStrokeColor">@color/chip_stroke_color</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">@dimen/radius_pill</item>
+        <item name="chipMinHeight">@dimen/chip_height</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="rippleColor">@color/forest_container</item>
+    </style>
+
+    <!-- ============================================================
+         Cards and surfaces
+         ============================================================ -->
+
+    <style name="Widget.ReClaim.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="strokeColor">@color/border_soft</item>
+        <item name="strokeWidth">@dimen/card_stroke</item>
+    </style>
+
+    <style name="Widget.ReClaim.Card.Flat" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/border_soft</item>
+        <item name="strokeWidth">@dimen/card_stroke</item>
+    </style>
+
+    <!-- ============================================================
+         Misc
+         ============================================================ -->
+
+    <!-- Tappable settings row on the Profile screen -->
+    <style name="Widget.ReClaim.ProfileRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingTop">@dimen/space_md</item>
+        <item name="android:paddingBottom">@dimen/space_md</item>
+        <item name="android:paddingStart">@dimen/space_lg</item>
+        <item name="android:paddingEnd">@dimen/space_lg</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="Widget.ReClaim.Divider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+</resources>

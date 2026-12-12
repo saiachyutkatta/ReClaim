@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         ReClaim Premium Brand Palette
+         Editorial Campus Craft: Deep Forest, Warm Cream, Terracotta
+         ============================================================ -->
+
+    <!-- Core brand -->
+    <color name="forest_primary">#174B3A</color>
+    <color name="cream_background">#F6F5EF</color>
+    <color name="cream_elevated">#FAF9F5</color>
+    <color name="terracotta">#D96D45</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#1A211D</color>
+    <color name="text_muted">#6E756D</color>
+    <color name="text_subtle">#949B92</color>
+    <color name="charcoal">#1D2420</color>
+    <color name="charcoal_secondary">#343C37</color>
+
+    <!-- Forest green scale -->
+    <color name="forest_deep">#0D2F23</color>
+    <color name="forest_dark">#0F3628</color>
+    <color name="forest_mid">#1E5D48</color>
+    <color name="forest_light">#2B785D</color>
+    <color name="forest_mist">#EBF3EE</color>
+    <color name="forest_container">#DCEAE2</color>
+    <color name="forest_container_on">#0F3628</color>
+
+    <!-- Terracotta / Lost scale -->
+    <color name="terracotta_dark">#B54E2A</color>
+    <color name="terracotta_soft">#FDF1EC</color>
+    <color name="terracotta_container">#F7E4DA</color>
+    <color name="terracotta_container_on">#8E3F1F</color>
+    <color name="terracotta_border">#EDC5B4</color>
+
+    <!-- Found emerald scale -->
+    <color name="found_emerald">#18684B</color>
+    <color name="found_soft">#EBF6F0</color>
+    <color name="found_border">#B8DCC9</color>
+
+    <!-- Amber / Match highlight scale -->
+    <color name="amber_gold">#D49228</color>
+    <color name="amber_soft">#FCF4E4</color>
+    <color name="amber_border">#EED7A9</color>
+    <color name="amber_text">#8A5A0B</color>
+
+    <!-- Soft sage + warm neutrals -->
+    <color name="sage_soft">#E4EDE6</color>
+    <color name="sage_mid">#CBD9CF</color>
+    <color name="sage_deep">#9FB9A8</color>
+    <color name="warm_neutral">#EDE7DA</color>
+    <color name="warm_neutral_deep">#DED5C2</color>
+
+    <!-- Surfaces, borders and dividers -->
+    <color name="surface_variant">#F0EDE4</color>
+    <color name="surface_tinted">#F9F8F3</color>
+    <color name="border_soft">#E4E0D4</color>
+    <color name="border_strong">#D4CFC0</color>
+    <color name="divider">#ECE8DE</color>
+
+    <!-- Item thumbnail tile tints -->
+    <color name="tile_sage">#E4EDE6</color>
+    <color name="tile_warm">#F2EAE0</color>
+    <color name="tile_terracotta">#F9E6DD</color>
+    <color name="tile_green">#DCE9E2</color>
+
+    <!-- Status accents -->
+    <color name="status_lost_bg">#FDF0EA</color>
+    <color name="status_lost_text">#A94522</color>
+    <color name="status_found_bg">#E6F3EC</color>
+    <color name="status_found_text">#124835</color>
+
+    <!-- Translucent overlays used on hero & camera surfaces -->
+    <color name="hero_overlay_soft">#29FFFFFF</color>
+    <color name="hero_overlay_line">#47FFFFFF</color>
+    <color name="hero_text_soft">#DCEAE2</color>
+    <color name="hero_text_muted">#A9C4B8</color>
+    <color name="scrim_dark">#990B1A14</color>
+
+    <!-- Material system roles -->
+    <color name="color_primary">@color/forest_primary</color>
+    <color name="color_on_primary">@color/white</color>
+    <color name="color_secondary">@color/terracotta</color>
+    <color name="color_on_secondary">@color/white</color>
+    <color name="color_surface">@color/white</color>
+    <color name="color_on_surface">@color/text_dark</color>
+    <color name="color_background">@color/cream_background</color>
+    <color name="color_on_background">@color/text_dark</color>
+    <color name="color_outline">@color/border_soft</color>
+    <color name="color_outline_variant">@color/border_soft</color>
+</resources>

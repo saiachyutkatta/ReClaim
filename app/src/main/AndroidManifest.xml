@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ReClaim">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ReClaim">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ReClaim"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ReportDetailActivity"
+            android:exported="false"
+            android:label="@string/detail_title"
+            android:parentActivityName=".MainActivity"
+            android:theme="@style/Theme.ReClaim" />
+
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"
+            android:label="@string/auth_login_title"
+            android:theme="@style/Theme.ReClaim"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false"
+            android:label="@string/auth_register_title"
+            android:theme="@style/Theme.ReClaim"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".camera.CameraActivity"
+            android:exported="false"
+            android:label="@string/camera_title"
+            android:theme="@style/Theme.ReClaim" />
+
+        <activity
+            android:name=".report.ReportFormActivity"
+            android:exported="false"
+            android:label="@string/report_new_lost"
+            android:theme="@style/Theme.ReClaim"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".chat.ChatInboxActivity"
+            android:exported="false"
+            android:label="@string/chat_title"
+            android:theme="@style/Theme.ReClaim" />
+
+        <activity
+            android:name=".chat.ChatActivity"
+            android:exported="false"
+            android:label="@string/chat_title"
+            android:theme="@style/Theme.ReClaim"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".PrivacyActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ReClaim" />
+
+        <activity
+            android:name=".HelpActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ReClaim" />
+
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ReClaim" />
+
+    </application>
+</manifest>

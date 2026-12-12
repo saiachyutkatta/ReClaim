@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Generic item illustration fallback (96x96 viewport). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <path
+        android:fillColor="#CBD9CF"
+        android:pathData="M30,24 H66 A8,8 0 0 1 74,32 V64 A8,8 0 0 1 66,72 H30 A8,8 0 0 1 22,64 V32 A8,8 0 0 1 30,24 Z" />
+
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M36,50 L44,60 L52,50 L60,62 H36 Z" />
+
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M32,38 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

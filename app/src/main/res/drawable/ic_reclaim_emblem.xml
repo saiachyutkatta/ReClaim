@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Outer forest emblem -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M24,8 H72 A16,16 0 0 1 88,24 V72 A16,16 0 0 1 72,88 H24 A16,16 0 0 1 8,72 V24 A16,16 0 0 1 24,8 Z" />
+
+    <!-- Subtle inner highlight ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,14 H72 A10,10 0 0 1 82,24 V72 A10,10 0 0 1 72,82 H24 A10,10 0 0 1 14,72 V24 A10,10 0 0 1 24,14 Z"
+        android:strokeColor="#2EFFFFFF"
+        android:strokeWidth="1.5" />
+
+    <!-- Return orbit arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,54 A26,20 -18 0,0 72,40"
+        android:strokeColor="#87D9B4"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+    <!-- Magnifier ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,44 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0"
+        android:strokeColor="#F6F5EF"
+        android:strokeWidth="4.5" />
+
+    <!-- Magnifier handle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M58.5,57.5 L69,68"
+        android:strokeColor="#F6F5EF"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+
+    <!-- Parcel cube inside lens -->
+    <path
+        android:fillColor="#F6F5EF"
+        android:pathData="M45,33 L54,38 L45,43 L36,38 Z" />
+    <path
+        android:fillColor="#DCEAE2"
+        android:pathData="M36,40 L44,44.5 V54 L36,49.5 Z" />
+    <path
+        android:fillColor="#A9C4B8"
+        android:pathData="M54,40 L46,44.5 V54 L54,49.5 Z" />
+
+    <!-- Terracotta beacon dot -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M71,24 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

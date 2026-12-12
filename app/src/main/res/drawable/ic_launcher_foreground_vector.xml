@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Safe-zone centered artwork (within 66dp circle of 108dp canvas) -->
+    <!-- Return orbit arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,60 A26,20 -18 0,0 79,46"
+        android:strokeColor="#7FC9A8"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+    <!-- Magnifying ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,50 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0"
+        android:strokeColor="#F6F5EF"
+        android:strokeWidth="4.5" />
+
+    <!-- Magnifier handle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M63.5,62.5 L74,73"
+        android:strokeColor="#F6F5EF"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+
+    <!-- Parcel cube -->
+    <path
+        android:fillColor="#F6F5EF"
+        android:pathData="M51,39.5 L59.5,44.2 L51,49 L42.5,44.2 Z" />
+    <path
+        android:fillColor="#DCEAE2"
+        android:pathData="M42.5,46 L50,50.2 V59 L42.5,54.8 Z" />
+    <path
+        android:fillColor="#A9C4B8"
+        android:pathData="M59.5,46 L52,50.2 V59 L59.5,54.8 Z" />
+
+    <!-- Terracotta spark dot -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M74,32 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+</vector>

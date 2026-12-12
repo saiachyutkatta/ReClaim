@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Key bunch illustration (96x96 viewport). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Split ring -->
+    <path
+        android:pathData="M31,46 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z"
+        android:strokeColor="#174B3A"
+        android:strokeWidth="6"
+        android:fillColor="#00000000" />
+
+    <!-- Key shaft -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M44,36 H74 A4,4 0 0 1 78,40 A4,4 0 0 1 74,44 H44 A4,4 0 0 1 40,40 A4,4 0 0 1 44,36 Z" />
+
+    <!-- Key teeth -->
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M64,44 H70 V56 A2,2 0 0 1 68,58 H66 A2,2 0 0 1 64,56 Z" />
+    <path
+        android:fillColor="#174B3A"
+        android:pathData="M54,44 H58 V52 A2,2 0 0 1 56,54 H54 Z" />
+
+    <!-- Terracotta fob -->
+    <path
+        android:fillColor="#D96D45"
+        android:pathData="M46,62 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 Z" />
+</vector>

@@ -1,0 +1,9 @@
+// Top-level build file. Plugins are declared here and applied in the module build files.
+plugins {
+    id 'com.android.application' version '9.4.1' apply false
+
+    // Firebase configuration is generated from app/google-services.json by this plugin.
+    // It is only *applied* when that file exists (see app/build.gradle), so a checkout
+    // without credentials still builds.
+    id 'com.google.gms.google-services' version '4.4.2' apply false
+}

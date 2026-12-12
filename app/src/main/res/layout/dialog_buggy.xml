@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_buggy" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Buggy"
+            android:textColor="@color/charcoal"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Hi! I'm Buggy, your ReClaim assistant. Need help finding something or reporting an item?"
+        android:textColor="@color/text_muted" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/chip_find" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Find an item" />
+            <Button android:id="@+id/chip_lost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Report Lost" />
+            <Button android:id="@+id/chip_found" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Report Found" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>
